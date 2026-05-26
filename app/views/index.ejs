@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title><%= title %></title>
+</head>
+
+<body>
+
+    <h1>My Name: <%= myName %></h1>
+
+    <h1><%= title %></h1>
+
+    <ul>
+        <% definitions.forEach(function(item) { %>
+
+            <li>
+                <strong><%= item.name %></strong> :
+                <%= item.definition %>
+            </li>
+
+        <% }); %>
+    </ul>
+
+</body>
+
+</html>
